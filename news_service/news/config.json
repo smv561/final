@@ -1,0 +1,9 @@
+{
+    "rss":[
+       "https://www.f1news.ru/export/news.xml",
+       "https://www.sports.ru/rss/all_news.xml",
+       "https://www.championat.com/rss/news/",
+       "https://rssexport.rbc.ru/sport/news/30/base.rss"
+    ],
+    "request_period": 5
+ }
